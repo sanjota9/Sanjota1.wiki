@@ -10,3 +10,13 @@ I love to travel.I like exploring new culture,languages and foods.Mostly I prefe
 
 
 ![Trecking](https://media-cdn.tripadvisor.com/media/attractions-splice-spp-480x320/06/96/52/8e.jpg)
+
+
+![treck](https://github.com/sanjota9/Sanjota1/blob/main/treck.jpg)
+
+
+ |SL.NO|PLACE|DAY|
+ |-----|-----|---|
+ |1|Gulmarg|Monday|
+ |2|Srinagar|Tuesday|
+ |3|Amarnath|wednesday|
